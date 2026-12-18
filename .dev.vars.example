@@ -1,0 +1,4 @@
+# Copy to .dev.vars for local development (`npm run dev`). Never commit .dev.vars.
+# Lets you open http://localhost:8787/admin/ without Cloudflare Access.
+# Only honored for localhost requests.
+ADMIN_DEV_EMAIL=you@example.com

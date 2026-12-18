@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Admin | Dogeared Plush Repair Co.</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#20223A">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/brand/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/admin/assets/admin.css">
+<script src="/admin/assets/admin.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="/admin/">
+      <img src="/assets/images/brand/logo-128.png" width="128" height="128" alt="">
+      <span>Dogeared<small>Admin</small></span>
+    </a>
+    <nav aria-label="Admin sections">
+      <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#inquiries">Inquiries</a></li>
+        <li><a href="#repairs">Repair queue</a></li>
+        <li><a href="#documents">Documents</a></li>
+        <li><a href="#links">Quick links</a></li>
+      </ul>
+    </nav>
+    <div class="session">
+      <span class="session-label">Signed in as</span>
+      <span id="sessionEmail" class="session-email">…</span>
+      <a href="/cdn-cgi/access/logout" class="session-logout">Sign out</a>
+    </div>
+  </aside>
+
+  <main id="main" tabindex="-1">
+    <section id="overview" class="panel" aria-labelledby="overview-title">
+      <h1 id="overview-title">Overview</h1>
+      <p class="lede">Behind-the-scenes tools for running Dogeared. Modules marked <span class="tag">Planned</span> are placeholders for upcoming features.</p>
+      <div class="cards">
+        <a class="card" href="#inquiries"><span class="card-kicker">Customers</span><strong>Inquiries</strong><span>Contact-form messages and follow-ups.</span><span class="tag">Planned</span></a>
+        <a class="card" href="#repairs"><span class="card-kicker">Operations</span><strong>Repair queue</strong><span>Quotes, approvals, work in progress, pickup.</span><span class="tag">Planned</span></a>
+        <a class="card" href="#documents"><span class="card-kicker">Reference</span><strong>Documents</strong><span>Agreements, drop-off instructions, guides, flyers.</span><span class="tag tag-live">Live</span></a>
+      </div>
+    </section>
+
+    <section id="inquiries" class="panel" aria-labelledby="inquiries-title">
+      <h2 id="inquiries-title">Inquiries <span class="tag">Planned</span></h2>
+      <p>Contact-form submissions currently arrive by email at <a href="mailto:contact@dogearedplush.com">contact@dogearedplush.com</a>. A future version will also store each inquiry here so you can track replies and turn them into quotes.</p>
+    </section>
+
+    <section id="repairs" class="panel" aria-labelledby="repairs-title">
+      <h2 id="repairs-title">Repair queue <span class="tag">Planned</span></h2>
+      <p>Track each repair from quote through approval, drop-off, work, customer update, pickup, and payment.</p>
+      <ol class="pipeline" aria-label="Planned repair stages">
+        <li>Inquiry</li><li>Quote</li><li>Approved</li><li>Dropped off</li><li>In repair</li><li>Ready</li><li>Picked up</li>
+      </ol>
+    </section>
+
+    <section id="documents" class="panel" aria-labelledby="documents-title">
+      <h2 id="documents-title">Documents</h2>
+      <p>Built from <code>docs/business/</code> in the repository on every deploy.</p>
+      <div id="documentList" class="documents" aria-live="polite"><p class="muted">Loading documents…</p></div>
+    </section>
+
+    <section id="links" class="panel" aria-labelledby="links-title">
+      <h2 id="links-title">Quick links</h2>
+      <ul class="link-list">
+        <li><a href="/" target="_blank" rel="noopener">Public website</a></li>
+        <li><a href="https://www.instagram.com/dogeared.plush" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://dash.cloudflare.com/" target="_blank" rel="noopener noreferrer">Cloudflare dashboard</a></li>
+        <li><a href="https://search.google.com/search-console" target="_blank" rel="noopener noreferrer">Google Search Console</a></li>
+      </ul>
+    </section>
+  </main>
+</div>
+</body>
+</html>

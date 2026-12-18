@@ -1,0 +1,14 @@
+# Legacy asset URLs from the original single-file site (may be cached by
+# search engines and social previews). Keep these until traffic drops off.
+/Dogeared%20Plush%20Repair%20Logo.png  /assets/images/brand/logo-512.png  301
+/4C3ACD71-116F-4150-8021-01F3FF267C5D.jpg  /assets/images/about/demi.jpg  301
+/Logo_Medium.png  /assets/images/brand/logo-512.png  301
+/Dino-before.JPG  /assets/images/restorations/dino-before.jpg  301
+/Dino-after.jpg  /assets/images/restorations/dino-after.jpg  301
+/Bottle-before.JPG  /assets/images/restorations/bottle-before.jpg  301
+/Bottle-after.JPG  /assets/images/restorations/bottle-after.jpg  301
+/weight-before.JPG  /assets/images/restorations/dumbbell-before.jpg  301
+/weight-after.JPG  /assets/images/restorations/dumbbell-after.jpg  301
+/bear-before.JPG  /assets/images/restorations/bear-before.jpg  301
+/bear-after.JPG  /assets/images/restorations/bear-after.jpg  301
+/index.html  /  301
