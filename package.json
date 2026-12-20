@@ -6,11 +6,14 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
+    "pdf": "node scripts/html-to-pdf.mjs",
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
     "test": "node --test"
   },
   "devDependencies": {
+    "pdf-lib": "^1.17.1",
+    "puppeteer-core": "^26.3.0",
     "wrangler": "^4.0.0"
   },
   "engines": {

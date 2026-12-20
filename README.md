@@ -23,7 +23,9 @@ Marketing website, contact-form API, and admin portal for [dogearedplush.com](ht
 │   ├── routes/admin.js    /admin and /api/admin/* authentication
 │   └── lib/               Shared helpers (Access JWT verification, JSON responses)
 ├── test/                  Worker tests (node --test)
-├── scripts/build.mjs      Builds dist/ from site/, admin/, and docs/business/
+├── scripts/
+│   ├── build.mjs          Builds dist/ from site/, admin/, and docs/business/
+│   └── html-to-pdf.mjs    Converts HTML documents to PDF (form controls become fillable fields)
 ├── design/                Full-resolution source artwork and photos (not deployed)
 ├── docs/
 │   ├── admin-portal.md    How to set up and extend the admin portal
@@ -60,4 +62,5 @@ Pushing to `main` deploys the site. Cloudflare Workers Builds runs `npx wrangler
   ```
 - **Add a page:** create `site/<page>/index.html` (served at `/<page>/`) and add the URL to `site/sitemap.xml`.
 - **Add a business document:** put it in `docs/business/<category>/`. It will appear in the admin portal's Documents list after the next deploy.
+- **Make or update a PDF from an HTML document:** edit the `.html` file, then run `npm run pdf -- docs/business/templates/additional-work-authorization.html`. The repair agreement, additional work authorization, and drop-off instructions are all built this way and share the same header, fonts, and colors; keep them matching when you change one. The PDF is written next to the HTML file (or to `--out <file.pdf>`), and you can pass several HTML files at once. Every `<input>`, `<textarea>`, and checkbox becomes a fillable PDF field named after its `name` attribute. It needs Google Chrome installed; set `CHROME_PATH` to use another Chromium-based browser.
 - **Add an admin feature:** see [docs/admin-portal.md](docs/admin-portal.md).
