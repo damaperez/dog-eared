@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 324">
-  <!-- Cover the original small glyph and redraw a larger one slightly left for padding. -->
-  <rect x="84" y="269" width="22" height="22" fill="#14151d"/>
-  <g fill="none" stroke="#f425a5" stroke-width="1.8">
-    <rect x="87" y="272" width="16" height="16" rx="3.5"/>
-    <circle cx="95" cy="280" r="3.8"/>
-    <circle cx="99.5" cy="275.5" r="1.1" fill="#f425a5" stroke="none"/>
-  </g>
-</svg>

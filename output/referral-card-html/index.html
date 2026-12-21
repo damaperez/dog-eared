@@ -11,16 +11,14 @@
     .card { width: 3.75in; height: 2.25in; overflow: hidden; page-break-after: always; break-after: page; }
     .card:last-child { page-break-after: auto; break-after: auto; }
     .card img { display: block; width: 100%; height: 100%; object-fit: fill; }
-    .card { position: relative; }
-    .card .overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
     @media screen {
       body { padding: 24px; display: grid; gap: 24px; justify-content: start; }
-      .card { box-shadow: 0 2px 14px #0005; }
+      .card { box-shadow: 0 2px 14px #0005; zoom: 3; }
     }
   </style>
 </head>
 <body>
-  <main class="card" aria-label="Referral card, front"><img src="front.png" alt="A little thank-you: 15% off for referring a friend. Have your friend mention your name and spend a minimum of $25. You’ll receive 15% off your next service of $50 or more. Valid for one referral."><img class="overlay" src="overlay-front.svg" alt=""></main>
-  <main class="card" aria-label="Referral card, back"><img src="back.png" alt="Dogeared Plush Repair Co. Love and care are the antidote. contact@dogearedplush.com, @dogearedplush. Scan to visit dogearedplush.com."><img class="overlay" src="overlay-back.svg" alt=""></main>
+  <main class="card" aria-label="Referral card, front"><img src="front.png" alt="A little thank-you: 15% off for referring a friend. Have your friend mention your name and spend a minimum of $25. You’ll receive 15% off your next service of $50 or more. Valid for one referral."></main>
+  <main class="card" aria-label="Referral card, back"><img src="back.png" alt="Dogeared Plush Repair Co. Love and care are the antidote. contact@dogearedplush.com, @dogearedplush. Scan to visit dogearedplush.com."></main>
 </body>
 </html>
