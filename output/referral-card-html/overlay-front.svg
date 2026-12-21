@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 324">
+  <rect x="48" y="216" width="442" height="75" fill="#14151d"/>
+  <g fill="#fff9e9" font-family="'Arial Rounded MT Bold', 'Trebuchet MS', Arial, sans-serif" font-size="15.5" font-weight="600">
+    <text x="50" y="233">Have your friend mention your name</text>
+    <text x="50" y="251">and spend a minimum of $25. You’ll receive</text>
+    <text x="50" y="269">15% off your next service of $50 or more.</text>
+    <text x="50" y="287">Valid for one referral.</text>
+  </g>
+  <!-- Clear the stray mark and shift the needle slightly right. -->
+  <path d="M390 168 L421 112" fill="none" stroke="#14151d" stroke-width="5.4" stroke-linecap="round"/>
+  <path d="M393 168 L424 111" fill="none" stroke="#fff8e8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M393 168 L424 111" fill="none" stroke="#9d9a95" stroke-width="0.65" stroke-linecap="round"/>
+  <ellipse cx="424" cy="111.5" rx="2.2" ry="3.7" transform="rotate(28 424 111.5)" fill="#14151d" stroke="#fff8e8" stroke-width="1.05"/>
+  <path d="M421.6 114.2 C423.3 112.8 425.2 111 426.7 109.1" fill="none" stroke="#f425a5" stroke-width="1.9" stroke-linecap="round"/>
+</svg>
